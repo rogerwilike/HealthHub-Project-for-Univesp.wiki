@@ -1,0 +1,1 @@
+## VS Code instalado, Node JS (não instale com o vs code e CMD aberto), ter login do Firebase Google
